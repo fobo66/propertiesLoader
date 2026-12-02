@@ -5,7 +5,7 @@ plugins {
     `java-gradle-plugin`
 
     id("com.gradle.plugin-publish") version "2.2.1"
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("dev.detekt") version "2.0.0-alpha.7"
 }
 
 repositories {
